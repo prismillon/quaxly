@@ -11,6 +11,6 @@ dependencies = [
     "geopandas>=1.0.0",
     "matplotlib==3.11.2",
     "psycopg[binary]>=3.2.0",
-    "redis==8.2.0",
+    "redis==8.2.1",
     "sqlalchemy>=2.1.9",
 ]
